@@ -598,52 +598,19 @@
     <!-- JSON-LD Schema Markup for AI Search Crawlers -->
 
     <script type="application/ld+json">
-
-    {
-
-      "@context": "https://schema.org",
-
-      "@type": "SoftwareApplication",
-
-      "name": "Fees Please Features",
-
-      "description": "Exploration of features within Fees Please - GameDay dashboard, live ledger tracking, Team Wallet, and automated player availability invites.",
-
-      "brand": {
-
-        "@type": "Brand",
-
-        "name": "Fees Please"
-
-      },
-
-      "applicationCategory": "SportsApplication, FinancialApplication",
-
-      "operatingSystem": "All",
-
-      "featureList": "Live sideline availability tracking, Colour-coded Ledger (debt and credit badges), Square payments, Google Pay and Apple Pay integration, Team Wallet (Kitty buffers, player rewards, and expense logging), PlayHQ fixture synchronization, Smart fixture photo/spreadsheet upload, Dave AI help assistant and commentators",
-
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": "94"
-      },
-
-      "review": {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Social Team Manager"
-        }
-      }
-
-    }
-
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Fees Please Features",
+  "description": "Exploration of features within Fees Please - GameDay dashboard, live ledger tracking, Team Wallet, and automated player availability invites.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Fees Please"
+  },
+  "applicationCategory": "SportsApplication, FinancialApplication",
+  "operatingSystem": "All",
+  "featureList": "Live sideline availability tracking, Colour-coded Ledger (debt and credit badges), Square payments, Google Pay and Apple Pay integration, Team Wallet (Kitty buffers, player rewards, and expense logging), PlayHQ fixture synchronization, Smart fixture photo/spreadsheet upload, Dave AI help assistant and commentators"
+}
     </script>
 
 </head>
@@ -694,6 +661,7 @@
                 <a href="#payments" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-credit-card"></i> Payments</a>
                 <a href="#ledger" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-wallet"></i> Ledger</a>
                 <a href="#portal" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-mobile-screen-button"></i> Availability Hub</a>
+                <a href="#direct-debit" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-building-columns"></i> Direct Debit</a>
                 <a href="#emails" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-paper-plane"></i> Email Invites</a>
                 <a href="#wallet" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-coins"></i> Team Kitty</a>
                 <a href="#lineups" style="font-size:0.85rem; font-weight:600; color:var(--muted); display:inline-flex; align-items:center; gap:0.4rem;" class="feature-nav-link"><i class="fa-solid fa-clipboard-list"></i> Team List Generator</a>
@@ -847,6 +815,7 @@
             <p style="color: var(--muted); max-width: 520px; margin: 0.5rem auto 1.5rem; font-size: 1.05rem;">Fees Please Plus is where the fun stuff comes in.</p>
             <p style="color: #fff; max-width: 520px; margin: 0 auto 1.5rem; font-size: 0.95rem; font-weight: 600;">When you upgrade you get all the free features plus you can:</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; max-width: 750px; margin: 0 auto;">
+                <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> collect match fees by weekly direct debit</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> send email reminders and invitations</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> reward players for playing regularly</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> create team list images for social media in seconds</span>
@@ -856,6 +825,40 @@
     </section>
 
     <!-- 5. EMAIL INVITES (MOVED TO TOP OF PLUS) -->
+    <!-- DIRECT DEBIT -->
+    <section style="padding:5rem 0; background:var(--bg-dark); border-bottom:1px solid var(--border);" id="direct-debit">
+        <div class="container">
+            <div class="feature-row reverse animate-on-scroll">
+                <div class="feature-visual">
+                    <div style="max-width:340px; margin:0 auto; display:flex; flex-direction:column; gap:1rem;">
+                        <div style="background:#18181b; border:1px solid #27272a; border-radius:16px; padding:1.25rem; box-shadow:0 20px 50px rgba(0,0,0,0.4);">
+                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#f2b705;">Monday · Notice email</div>
+                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">You owe $30 for 2 games</div>
+                            <div style="margin-top:0.25rem; font-size:0.85rem; color:#a1a1aa;">This comes out of your account on Thursday, less anything you pay before then.</div>
+                        </div>
+                        <div style="background:#18181b; border:1px solid #27272a; border-radius:16px; padding:1.25rem; box-shadow:0 20px 50px rgba(0,0,0,0.4);">
+                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#00bc7d;">Thursday · Debited</div>
+                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">$30 collected</div>
+                            <div style="margin-top:0.25rem; font-size:0.85rem; color:#a1a1aa;">Shows as clearing in the Ledger, then paid once the bank confirms.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-text">
+                    <div class="section-label" style="display:inline-flex; align-items:center; gap:0.4rem; background: rgba(242, 183, 5, 0.1); border: 1px solid rgba(242, 183, 5, 0.2); color: #f2b705;"><i class="fa-solid fa-building-columns"></i> Direct Debit</div>
+                    <h2>Stop chasing. Match fees come out every Thursday.</h2>
+                    <p>Players sign up once from an email link and their unpaid match fees are collected automatically each week by direct debit from their Australian bank account. No app, no login, no reminders to send.</p>
+                    <ul class="feature-checklist gold">
+                        <li><strong>A heads-up every Monday.</strong> Players get an email saying what they owe for earlier games and what will come out on Thursday.</li>
+                        <li><strong>Only what's still owed.</strong> If a player pays cash or by card before Thursday, they're debited less, or nothing.</li>
+                        <li><strong>You stay in control.</strong> Skip any player's debit before Thursday's run. Debits are at least $10 and at most $100 a week.</li>
+                        <li><strong>Secure by design.</strong> Bank details go straight into Stripe's secure form and never touch Fees Please. Players can cancel any time.</li>
+                        <li><strong>No extra fees from us.</strong> Your team pays Stripe's direct debit fee per payment. Fees Please adds nothing on top.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section style="padding:5rem 0; border-bottom:1px solid var(--border);" id="emails">
         <div class="container">
             <div class="feature-row animate-on-scroll">
@@ -895,6 +898,7 @@
                         <li><strong>Triggered Availability Invites</strong> - trigger player availability email alerts on a scheduled weekly timeframe or configure them to be sent immediately when new fixtures are imported</li>
                         <li><strong>Outstanding Balance Reminders</strong> - automatically follow up outstanding dues with timed post-match payment requests sent directly to players</li>
                         <li><strong>Custom Deliverability Settings</strong> - schedule custom send times, alert triggers, and reminder intervals tailored specifically to your club's operational rhythm</li>
+                        <li><strong>Overdue Rules</strong> - optionally email players who fall behind each week with what they owe, and stop players who owe too much from marking themselves available until they pay up</li>
                         <li><strong>Account Summary Emails</strong> - automatically send scheduled updates providing a summary of the team's current financial position, active kitty buffers, and general availability status</li>
                     </ul>
                 </div>
@@ -926,6 +930,7 @@
                     <ul class="feature-checklist gold">
                         <li><strong>Track individual player payments.</strong> See how much each player has paid or how much they owe.</li>
                         <li><strong>Build a cash buffer for your team.</strong> Add a little extra to your match costs so you never have to make up the fee gap again.</li>
+                        <li><strong>Hand out fines.</strong> Turn on fines for a duck, a dropped catch or turning up late. Paid fines go straight into the kitty.</li>
                     </ul>
                     <p style="margin-top: 1.5rem; color: #fff; font-weight: 600;">Got extra cash in the kitty? Refund it, use it for the team or reward your players.</p>
                     <ul class="feature-checklist gold" style="margin-top: 0.75rem;">

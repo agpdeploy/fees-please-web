@@ -32,39 +32,22 @@
 
     <!-- JSON-LD Schema Markup for AI Search Crawlers -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Fees Please",
-      "operatingSystem": "All",
-      "applicationCategory": "SportsApplication, FinancialApplication",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "AUD",
-        "lowPrice": "0",
-        "highPrice": "12.99",
-        "offerCount": "3"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": "94"
-      },
-      "review": {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Social Team Manager"
-        }
-      },
-      "description": "Fees Please automates match fee collection and player availability tracking for amateur social sports teams. Integrated with Square for secure Scan to Pay card checkouts.",
-      "featureList": "Live player availability, Real-time team ledger, Square card payments, Apple Pay & Google Pay checkout, Team Wallet kitty tracking, Smart fixture upload, Dave AI commentator, Custom sponsors"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Fees Please",
+  "operatingSystem": "All",
+  "applicationCategory": "SportsApplication, FinancialApplication",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "AUD",
+    "lowPrice": "0",
+    "highPrice": "15.00",
+    "offerCount": "3"
+  },
+  "description": "Fees Please automates match fee collection and player availability tracking for amateur social sports teams. Integrated with Square for secure Scan to Pay card checkouts.",
+  "featureList": "Live player availability, Real-time team ledger, Square card payments, Apple Pay & Google Pay checkout, Team Wallet kitty tracking, Weekly direct debit, Smart fixture upload, Dave AI commentator, Custom sponsors"
+}
     </script>
 </head>
 <body>
@@ -435,16 +418,16 @@
                         card.style.borderColor = 'var(--green)';
                         label.style.color = 'var(--green)';
                         name.textContent = 'Pro Plan';
-                        price.innerHTML = '$12.99 <span style="font-size: 0.85rem; font-weight: 500; color: var(--muted);">/ month flat (or $10.75/mo billed annually)</span>';
-                        desc.textContent = 'Designed for power-organisers and multi-team captains. Covers up to 5 teams flat-rate and offers 0% platform fees.';
-                        features.innerHTML = '<li>✓ Up to 5 teams included flat-rate</li><li>✓ 0% Platform Clip (2.2% Square fee only)</li><li>✓ Includes all Plus features</li>';
+                        price.innerHTML = '$15 <span style="font-size: 0.85rem; font-weight: 500; color: var(--muted);">/ month flat, up to 5 teams (or $12.50/mo billed annually)</span>';
+                        desc.textContent = 'Built for clubs. Covers up to 5 teams flat-rate, adds club-wide reporting, and is cheaper than Plus from 4 teams.';
+                        features.innerHTML = '<li>✓ Up to 5 teams included flat-rate</li><li>✓ 0% Platform Clip (2.2% Square fee only)</li><li>✓ Includes all Plus features for every team</li><li>✓ Club-wide reporting &amp; branding</li>';
                         footnote.innerHTML = '*Requires connecting a free Square account. 2.2% total fee (Square fee only, 0% platform clip).';
                         btn.textContent = 'Get Started Free';
                         btn.href = 'https://app.feesplease.app/auth/register?plan=pro';
 
                         if (mName) {
                             mName.textContent = 'Pro Plan';
-                            mPrice.innerHTML = '$12.99 <span style="font-size: 0.72rem; color: var(--muted); font-weight: normal;">(or $10.75/mo annually)</span>';
+                            mPrice.innerHTML = '$15 <span style="font-size: 0.72rem; color: var(--muted); font-weight: normal;">(or $12.50/mo annually)</span>';
                             mBtn.textContent = 'Get Started Free';
                             mBtn.href = 'https://app.feesplease.app/auth/register?plan=pro';
                             mLabel.style.color = 'var(--green)';
@@ -454,16 +437,16 @@
                         card.style.borderColor = 'var(--green)';
                         label.style.color = 'var(--green)';
                         name.textContent = 'Plus Plan';
-                        price.innerHTML = '$4.99 <span style="font-size: 0.85rem; font-weight: 500; color: var(--muted);">/ month per team (or $3.75/mo billed annually)</span>';
+                        price.innerHTML = '$4 <span style="font-size: 0.85rem; font-weight: 500; color: var(--muted);">/ month per team (or $3.33/mo billed annually)</span>';
                         desc.textContent = 'Best value for active organisers. Unlocks automated lineup emails, Team Wallet tracking, multi-season history, and drops platform clip to 0%.';
-                        features.innerHTML = '<li>✓ Selected lineups & automated email invites</li><li>✓ Downloadable branded lineup graphics & team sheets</li><li>✓ Team Wallet (track individual player contributions)</li><li>✓ Custom team sponsors & multi-season statistics</li><li>✓ 0% platform clip (2.2% Square fee only)</li>';
+                        features.innerHTML = '<li>✓ Weekly direct debit for match fees</li><li>✓ Selected lineups & automated email invites</li><li>✓ Downloadable branded lineup graphics & team sheets</li><li>✓ Team Wallet (track individual player contributions)</li><li>✓ Custom team sponsors & multi-season statistics</li><li>✓ 0% platform clip (2.2% Square fee only)</li>';
                         footnote.innerHTML = '*Requires connecting a free Square account. 2.2% total fee (Square fee only, 0% platform clip).';
                         btn.textContent = 'Get Started Free';
                         btn.href = 'https://app.feesplease.app/auth/register?plan=plus';
 
                         if (mName) {
                             mName.textContent = 'Plus Plan';
-                            mPrice.innerHTML = '$4.99 <span style="font-size: 0.72rem; color: var(--muted); font-weight: normal;">(or $3.75/mo annually)</span>';
+                            mPrice.innerHTML = '$4 <span style="font-size: 0.72rem; color: var(--muted); font-weight: normal;">(or $3.33/mo annually)</span>';
                             mBtn.textContent = 'Get Started Free';
                             mBtn.href = 'https://app.feesplease.app/auth/register?plan=plus';
                             mLabel.style.color = 'var(--green)';

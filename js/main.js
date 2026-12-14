@@ -254,99 +254,6 @@ function initPricingToggle() {
     });
 }
 
-// ── Fee Savings Calculator ─────────────────────────────────
-function initCalculator() {
-    const calcPlayers = document.getElementById('calc-players');
-    const calcPlayersDisplay = document.getElementById('calc-players-display');
-    const calcFee = document.getElementById('calc-fee');
-    const calcFeeDisplay = document.getElementById('calc-fee-display');
-    const calcRounds = document.getElementById('calc-rounds');
-    const calcRoundsDisplay = document.getElementById('calc-rounds-display');
-    const calcDigital = document.getElementById('calc-digital');
-    const calcDigitalDisplay = document.getElementById('calc-digital-display');
-    
-    const calcFreeCost = document.getElementById('calc-free-cost');
-    const calcPlusCost = document.getElementById('calc-plus-cost');
-    const calcVerdict = document.getElementById('calc-verdict');
-    const calcVerdictText = document.getElementById('calc-verdict-text');
-    const calcVerdictSub = document.getElementById('calc-verdict-sub');
-
-    if (!calcPlayers || !calcFee || !calcRounds || !calcDigital) return;
-
-    function calculate() {
-        const players = parseInt(calcPlayers.value);
-        const fee = parseInt(calcFee.value);
-        const rounds = parseInt(calcRounds.value);
-        const digitalPercent = parseInt(calcDigital.value);
-
-        // Update displays
-        if (calcPlayersDisplay) calcPlayersDisplay.textContent = players;
-        if (calcFeeDisplay) calcFeeDisplay.textContent = fee;
-        if (calcRoundsDisplay) calcRoundsDisplay.textContent = rounds;
-        if (calcDigitalDisplay) calcDigitalDisplay.textContent = digitalPercent;
-
-        // Math: Total digital fees collected per season
-        const totalDigitalFees = players * fee * rounds * (digitalPercent / 100);
-        
-        // Free tier has 2.5% clip
-        const freeCost = Math.round(totalDigitalFees * 0.025);
-        
-        // Plus tier has $69 annual sub + 30c flat clip per digital transaction
-        const transactions = Math.round(players * rounds * (digitalPercent / 100));
-        const plusCost = 69 + Math.round(transactions * 0.30);
-
-        if (calcFreeCost) calcFreeCost.textContent = '$' + freeCost;
-        if (calcPlusCost) calcPlusCost.textContent = '$' + plusCost;
-
-        if (!calcVerdict || !calcVerdictText || !calcVerdictSub) return;
-
-        if (freeCost > plusCost) {
-            // Plus is cheaper
-            const savings = freeCost - plusCost;
-            calcVerdictText.textContent = `🎉 Plus saves your team $${savings}/season!`;
-            calcVerdictSub.textContent = `At a 2.5% Free clip, you'd pay $${freeCost} in platform fees. Plus (sub + 30¢ flat clips) is only $${plusCost} total.`;
-            calcVerdict.style.background = 'rgba(0, 188, 125, 0.08)';
-            calcVerdict.style.borderColor = 'rgba(0, 188, 125, 0.2)';
-            calcVerdictText.style.color = '#00bc7d';
-        } else if (freeCost === plusCost) {
-            // Equal cost
-            calcVerdictText.textContent = `⚖️ Plus is exactly the same cost as Free!`;
-            calcVerdictSub.textContent = `Your transaction fees match the Plus tier cost ($${plusCost} total). Upgrade for availability invites, selection emails & AI summaries for no extra net cost.`;
-            calcVerdict.style.background = 'rgba(0, 188, 125, 0.08)';
-            calcVerdict.style.borderColor = 'rgba(0, 188, 125, 0.2)';
-            calcVerdictText.style.color = '#00bc7d';
-        } else {
-            // Free is cheaper
-            const difference = plusCost - freeCost;
-            calcVerdictText.textContent = `📋 Free tier is cost-effective, but Plus is only $${difference} more/yr.`;
-            calcVerdictSub.textContent = `Plus unlocks Team Wallet tracking, printable team sheets, and availability & selected lineup email invitations.`;
-            calcVerdict.style.background = 'rgba(255, 255, 255, 0.03)';
-            calcVerdict.style.borderColor = 'var(--border)';
-            calcVerdictText.style.color = '#fff';
-        }
-    }
-
-    [calcPlayers, calcFee, calcRounds, calcDigital].forEach(input => {
-        input.addEventListener('input', () => {
-            calculate();
-        });
-        
-        input.addEventListener('change', () => {
-            if (typeof posthog !== 'undefined') {
-                posthog.capture('calculator_interacted', {
-                    players: calcPlayers.value,
-                    fee: calcFee.value,
-                    rounds: calcRounds.value,
-                    digital: calcDigital.value
-                });
-            }
-        });
-    });
-
-    // Init
-    calculate();
-}
-
 // ── Bootstrap ─────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
     const headerEl = document.getElementById('header-placeholder');
@@ -366,7 +273,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
     initTracking();
     initPricingToggle();
-    initCalculator();
     showConsentBanner();
 
     // Track page view
