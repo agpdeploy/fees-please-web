@@ -1,0 +1,24 @@
+<nav id="main-nav" class="fixed top-0 w-full z-50 transition-all duration-300" style="background: rgba(15,15,17,0); backdrop-filter: blur(0px);">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+        <a href="./" id="nav-logo-link">
+            <img src="assets/logo-green.png" alt="Fees Please" class="h-10 w-auto" id="nav-logo" width="133" height="40">
+        </a>
+        <div class="hidden md:flex space-x-8 items-center">
+            {{desktopLinks}}
+            <a href="https://app.feesplease.app" class="btn-primary text-sm py-2 px-5" data-track-event="nav_cta_click" id="nav-cta-btn">Get Started Free →</a>
+        </div>
+        <button class="md:hidden text-zinc-400 hover:text-white transition-colours" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+    <div class="hidden md:hidden border-t border-white/5 px-6 py-4 space-y-4" id="mobile-menu" style="background: rgba(15,15,17,0.95);">
+        {{mobileLinks}}
+        <div style="border-top: 1px solid rgba(255,255,255,0.08); margin: 0.5rem 0;"></div>
+        <a href="contact" class="block text-sm font-medium text-zinc-400 hover:text-white transition-colours py-1">Contact</a>
+        <a href="affiliates" class="block text-sm font-medium text-zinc-400 hover:text-white transition-colours py-1">Affiliate Program</a>
+        <a href="https://feespleaseapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener" class="block text-sm font-medium text-zinc-400 hover:text-white transition-colours py-1">Help Centre</a>
+        <a href="https://app.feesplease.app" class="btn-primary text-sm py-2.5 w-full justify-center mt-4">Get Started Free →</a>
+    </div>
+</nav>

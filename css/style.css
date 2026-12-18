@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* ===========================
    RESET & BASE
@@ -131,7 +130,7 @@ img { max-width: 100%; }
 /* ===========================
    NAV
 =========================== */
-#header-placeholder nav {
+#main-nav {
     position: fixed;
     top: 0;
     width: 100%;
@@ -896,3 +895,37 @@ footer { background: var(--bg-dark); border-top: 1px solid var(--border); paddin
     .mock-stat-grid { grid-template-columns: repeat(2, 1fr); }
     .consent-banner { flex-direction: column; text-align: center; }
 }
+/* ===========================
+   FEATURES: MORE BUILT IN GRID
+=========================== */
+.more-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+.more-card { padding: 1.75rem; }
+.more-card > i {
+    font-size: 1.25rem;
+    color: var(--green);
+    background: var(--green-glow);
+    width: 2.75rem; height: 2.75rem;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+.more-card h3 { font-size: 1.05rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem; }
+.more-card p { font-size: 0.92rem; color: var(--muted); line-height: 1.65; }
+@media (max-width: 900px) { .more-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .more-grid { grid-template-columns: 1fr; } }
+
+/* ===========================
+   FOOTER LINKS
+=========================== */
+.footer-heading { font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#52525b; margin-bottom:1rem; }
+.footer-links { display:flex; flex-direction:column; gap:0.6rem; }
+.footer-link { font-size:0.875rem; color:#71717a; transition: color 0.2s; }
+.footer-link:hover, .footer-social:hover { color: var(--green); }
+.footer-social { color:#52525b; font-size:1rem; transition: color 0.2s; }
+
+/* Reserve space for lazy phone-screen videos so the page doesn't jump when they load */
+video.lazy-video { aspect-ratio: 434 / 942; }
