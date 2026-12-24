@@ -613,7 +613,7 @@
   },
   "applicationCategory": "SportsApplication, FinancialApplication",
   "operatingSystem": "All",
-  "featureList": "Live sideline availability tracking, Colour-coded Ledger (debt and credit badges), Square payments, Google Pay and Apple Pay integration, Team Wallet (Kitty buffers, player rewards, and expense logging), PlayHQ fixture synchronization, Smart fixture photo/spreadsheet upload, dAIve AI assistant, AI match commentators, Game Day fines and credits, Weekly BECS direct debit, Offline Game Day mode, iPad and tablet layout, Referral rewards"
+  "featureList": "Live sideline availability tracking, Colour-coded Ledger (debt and credit badges), Square payments, Google Pay and Apple Pay integration, Team Wallet (Kitty buffers, player rewards, and expense logging), PlayHQ fixture synchronization, Smart fixture photo/spreadsheet upload, dAIve AI assistant, AI match commentators, Game Day fines and credits, BECS direct debit after each match or weekly, Offline Game Day mode, iPad and tablet layout, Referral rewards"
 }
     </script>
 
@@ -850,7 +850,7 @@
             <p style="color: var(--muted); max-width: 520px; margin: 0.5rem auto 1.5rem; font-size: 1.05rem;">Fees Please Plus is where the fun stuff comes in.</p>
             <p style="color: #fff; max-width: 520px; margin: 0 auto 1.5rem; font-size: 0.95rem; font-weight: 600;">When you upgrade you get all the free features plus you can:</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; max-width: 750px; margin: 0 auto;">
-                <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> collect match fees by weekly direct debit</span>
+                <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> collect match fees by direct debit</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> send email reminders and invitations</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> reward players for playing regularly</span>
                 <span style="background: rgba(242, 183, 5, 0.08); border: 1px solid rgba(242, 183, 5, 0.2); color: #ffe066; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-check text-[#f2b705]"></i> create team list images for social media in seconds</span>
@@ -867,25 +867,26 @@
                 <div class="feature-visual">
                     <div style="max-width:340px; margin:0 auto; display:flex; flex-direction:column; gap:1rem;">
                         <div style="background:#18181b; border:1px solid #27272a; border-radius:16px; padding:1.25rem; box-shadow:0 20px 50px rgba(0,0,0,0.4);">
-                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#f2b705;">Monday · Notice email</div>
-                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">You owe $30 for 2 games</div>
-                            <div style="margin-top:0.25rem; font-size:0.85rem; color:#a1a1aa;">This comes out of your account on Thursday, less anything you pay before then.</div>
+                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#f2b705;">After the match · Notice email</div>
+                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">You owe $15 for Saturday's game</div>
+                            <div style="margin-top:0.25rem; font-size:0.85rem; color:#a1a1aa;">This comes out of your account tomorrow, less anything you pay before then.</div>
                         </div>
                         <div style="background:#18181b; border:1px solid #27272a; border-radius:16px; padding:1.25rem; box-shadow:0 20px 50px rgba(0,0,0,0.4);">
-                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#00bc7d;">Thursday · Debited</div>
-                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">$30 collected</div>
+                            <div style="font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#00bc7d;">Next morning · Debited</div>
+                            <div style="margin-top:0.6rem; color:#fff; font-weight:700;">$15 collected</div>
                             <div style="margin-top:0.25rem; font-size:0.85rem; color:#a1a1aa;">Shows as clearing in the Ledger, then paid once the bank confirms.</div>
                         </div>
                     </div>
                 </div>
                 <div class="feature-text">
                     <div class="section-label" style="display:inline-flex; align-items:center; gap:0.4rem; background: rgba(242, 183, 5, 0.1); border: 1px solid rgba(242, 183, 5, 0.2); color: #f2b705;"><i class="fa-solid fa-building-columns"></i> Direct Debit</div>
-                    <h2>Stop chasing. Match fees come out every Thursday.</h2>
-                    <p>Players sign up once from an email link and their unpaid match fees are collected automatically each week by direct debit from their Australian bank account. No app, no login, no reminders to send.</p>
+                    <h2>Stop chasing. Match fees come out on their own.</h2>
+                    <p>Players sign up once from an email link and their unpaid match fees are collected automatically by direct debit from their Australian bank account. No app, no login, no reminders to send.</p>
                     <ul class="feature-checklist gold">
-                        <li><strong>A heads-up every Monday.</strong> Players get an email saying what they owe for earlier games and what will come out on Thursday.</li>
-                        <li><strong>Only what's still owed.</strong> If a player pays cash or by card before Thursday, they're debited less, or nothing.</li>
-                        <li><strong>You stay in control.</strong> Skip any player's debit before Thursday's run. Debits are at least $10 and at most $100 a week.</li>
+                        <li><strong>You choose when.</strong> Debit the morning after you finalise each match, or once a week on Thursday.</li>
+                        <li><strong>A heads-up every time.</strong> Players get an email first, saying what they owe, which games it's for and when it comes out.</li>
+                        <li><strong>Only what's still owed.</strong> If a player pays cash or by card before the debit, they're debited less, or nothing.</li>
+                        <li><strong>You stay in control.</strong> Skip any player's debit before it runs. Debits are at least $10 and never more than $100 at a time.</li>
                         <li><strong>Secure by design.</strong> Bank details go straight into Stripe's secure form and never touch Fees Please. Players can cancel any time.</li>
                         <li><strong>No extra fees from us.</strong> Your team pays Stripe's direct debit fee per payment. Fees Please adds nothing on top.</li>
                     </ul>
