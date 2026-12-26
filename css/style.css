@@ -965,3 +965,13 @@ video.lazy-video { aspect-ratio: 434 / 942; }
     .showcase-card { scroll-snap-align: start; }
     .showcase-phone { width: 200px; max-height: 430px; }
 }
+
+/* Homepage one-minute overview */
+.overview-section { padding: 6rem 0; background: var(--bg-dark); }
+.overview-video { max-width: 860px; margin: 0 auto; border: 1px solid rgba(255,255,255,0.1); border-radius: 1.25rem; overflow: hidden; background: #000; box-shadow: 0 25px 60px -10px rgba(0,0,0,0.7), 0 0 35px rgba(0,188,125,0.15); }
+.overview-video > a, .overview-video iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.overview-video > a:focus-visible { outline: 3px solid var(--green); outline-offset: -4px; border-radius: 1.25rem; }
+.overview-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.overview-play { position: absolute; inset: 0; margin: auto; width: 4.5rem; height: 4.5rem; border-radius: 50%; background: var(--green-dark); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; padding-left: 0.25rem; box-shadow: 0 10px 30px rgba(0,0,0,0.35); transition: transform 0.2s; }
+.overview-video > a:hover .overview-play { transform: scale(1.08); }
+@media (max-width: 900px) { .overview-section { padding: 4rem 0; } }
